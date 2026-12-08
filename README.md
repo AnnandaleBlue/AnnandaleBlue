@@ -7,7 +7,7 @@ Que ce soit dans la santé, dans la robotique, dans les interactions avec l'homm
 Ayant naturellement choisi de faire des études supérieures en informatique, je me suis spécialisé en faisant 2 masters, l'un orienté humain, l'autre orienté robotique et apprentissage automatique. J'ai également pu effectuer 2 ans d'alternance dans une entreprise travaillant pour les centres de pompiers, ce qui m'a permis d'expérimenter différentes expériences autour du domaine de la data et de l'opérationnel. 
 
 
-PS : Des projets serons bientôt déposé ici en public, en attendant, vous pouvez me contacter sur LinkedIn !
+PS : Des projets seront bientôt déposés ici en public, en attendant, vous pouvez me contacter sur LinkedIn !
 
 *Fontenoy Anya*
 
